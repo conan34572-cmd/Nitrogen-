@@ -1024,7 +1024,7 @@ end
               })
             })
             fn24("Frame", {Parent = Frame6, AnchorPoint = Vector2.new(0.5, 1), Position = UDim2.new(0.5, 0, 1, 0), Size = UDim2.new(1, -28, 0, 1), BackgroundColor3 = Color3.new(1, 1, 1), BackgroundTransparency = 0.87, BorderSizePixel = 0, ZIndex = 53})
-            fn24("TextLabel", {Parent = Frame6, Position = UDim2.new(0, 18, 0, 0), Size = UDim2.new(0, 110, 1, 0), BackgroundTransparency = 1, Font = tbl7.FontTitle, Text = "CROKS HUB", TextColor3 = tbl7.ChampagneGold, TextSize = 17, TextXAlignment = Enum.TextXAlignment.Left, ZIndex = 53})
+            fn24("TextLabel", {Parent = Frame6, Position = UDim2.new(0, 18, 0, 0), Size = UDim2.new(0, 110, 1, 0), BackgroundTransparency = 1, Font = tbl7.FontTitle, Text = "Bình Hub", TextColor3 = tbl7.ChampagneGold, TextSize = 17, TextXAlignment = Enum.TextXAlignment.Left, ZIndex = 53})
             local tbl26 = {Parent = Frame6, Position = UDim2.new(0, 126, 0.5, -11), Size = UDim2.new(0, 74, 0, 22), BackgroundColor3 = tbl7.EmeraldMint, BackgroundTransparency = 0.84, ZIndex = 53}
             local UICorner5 = fn24("UICorner", {CornerRadius = UDim.new(1, 0)})
             local UIStroke2 = fn24("UIStroke", {Color = tbl7.EmeraldMint, Thickness = 1, Transparency = 0.48})
